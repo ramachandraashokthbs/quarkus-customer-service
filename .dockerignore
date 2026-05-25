@@ -1,0 +1,14 @@
+.git
+.gitignore
+*.md
+*.iml
+.idea
+.vscode
+target
+logs
+.DS_Store
+.env
+.env.local
+*.jar
+*.class
+__pycache__

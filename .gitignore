@@ -1,0 +1,49 @@
+# Maven
+target/
+*.jar
+*.war
+*.zip
+*.tar.gz
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+.flattened-pom.xml
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.code-workspace
+.eclipse/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Build
+*.class
+*.o
+*.so
+
+# Quarkus
+.quarkus/
+quarkus-app/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Misc
+node_modules/
+.node-gyp/
+*.swp
+*.swo
+*~
+.~lock*
